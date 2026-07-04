@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تاريخ الميلاد</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f5f5f5;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    margin:0;
+}
+
+.box{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    width:90%;
+    max-width:700px;
+    text-align:center;
+    box-shadow:0 0 15px rgba(0,0,0,0.1);
+}
+
+h2{
+    margin-bottom:20px;
+}
+
+input{
+    width:250px;
+    padding:10px;
+    font-size:18px;
+    text-align:center;
+}
+
+button{
+    margin-top:15px;
+    padding:10px 20px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+#result{
+    margin-top:20px;
+    font-size:18px;
+    line-height:1.8;
+    white-space:pre-wrap;
+}
+</style>
+</head>
+<body>
+
+<div class="box">
+    <h2>اكتب تاريخ ميلادك</h2>
+
+    <input type="text" id="birth">
+
+    <br>
+
+    <button onclick="checkDate()">دخول</button>
+
+    <div id="result"></div>
+</div>
+
+<script>
+function checkDate() {
+    const date = document.getElementById("birth").value.trim();
+    const result = document.getElementById("result");
+
+    if (date === "15/3") {
+        result.innerText = "عارف انك مضايقه مني و مش طايقني علشان الرساله اللي بعته بس عايزك تحطي نفسك مكاني دلوقتي واحده طلبت مني اني مكلمتهاش برايفت بعدها بدأت تتعامل معايا وحش ع جروب و قدام الناس و بتتكلم معاهم ف ضهري وحش كمان و كل ده و هي مش عايز حتى تقول السبب عارفه نفسي ف ايه بجد نفسي احذف كل اللي حصل ما بينا ده و نرجع زي ما كونا مع بعض و نبقا كويسين مع بعض بس دي حاجه مش ف أيدي بس عموما انا اسف حقك عليا متزعليش مني بجد و متقولتش خلاص حصل خير و الكلام  ده عايزك تطلعي كل اللي ف قلب علشان محدش يبقا مضايق حاجه من توصلي معايا بعد اذنك ";
+    } else {
+        result.innerText = "اخرج بره";
+    }
+}
+</script>
+
+</body>
+</html>
